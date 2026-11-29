@@ -44,12 +44,12 @@ export const ContactUsSectionForm: FC = () => {
     >
       {isSubmitted ? (
         <div className="absolute inset-0 z-30 flex flex-col items-center justify-center space-y-2 bg-white p-4">
-          <h1 className="w-full text-center font-mono text-3xl font-semibold">
+          <h2 className="w-full text-center font-mono text-3xl font-semibold">
             <CheckCircleIcon className="mx-auto mb-4 size-12" />
             Thank you for your request!
-          </h1>
+          </h2>
           <div className="text-center text-lg text-gray-700">
-            We will react out as soon as possible
+            We will reach out as soon as possible
           </div>
           <div className="mt-4">
             <button
