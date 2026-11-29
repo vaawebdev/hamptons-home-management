@@ -49,7 +49,7 @@ export const ContactUsSectionForm: FC = () => {
             Thank you for your request!
           </h1>
           <div className="text-center text-lg text-gray-700">
-            We will react out as soon as possible
+            We will reach out as soon as possible
           </div>
           <div className="mt-4">
             <button
