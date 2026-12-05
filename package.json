@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Hamptons Home Management Website",
   "license": "MIT",
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@12.26.0",
   "type": "module",
   "scripts": {
     "build": "cross-env NODE_ENV=production NODE_OPTIONS=\"--no-deprecation --max-old-space-size=8000\" next build",
@@ -36,7 +36,7 @@
     "focus-trap-react": "12.0.4",
     "libphonenumber-js": "1.13.18",
     "lodash-es": "4.18.1",
-    "lucide-react": "1.88.0",
+    "lucide-react": "1.87.0",
     "next": "16.5.0",
     "next-recaptcha-v3": "1.5.3",
     "payload": "3.94.2",
@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@dotenvx/dotenvx": "2.38.2",
-    "@react-email/ui": "6.11.19",
+    "@react-email/ui": "6.11.18",
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
     "@types/gtag.js": "0.0.20",
@@ -61,28 +61,8 @@
     "oxfmt": "0.81.0",
     "oxlint": "1.96.0",
     "postcss": "8.5.34",
-    "react-email": "6.11.19",
+    "react-email": "6.11.18",
     "tailwindcss": "4.3.5",
     "typescript": "6.0.3"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "sharp",
-      "esbuild",
-      "unrs-resolver"
-    ],
-    "ignoredBuiltDependencies": [
-      "@tailwindcss/oxide"
-    ],
-    "overrides": {
-      "dompurify": "3.5.1",
-      "mongoose": "8.24.12"
-    },
-    "auditConfig": {
-      "ignoreGhsas": [
-        "GHSA-834v-8h66-3h79",
-        "GHSA-rj75-hqrm-r3gf"
-      ]
-    }
   }
 }
