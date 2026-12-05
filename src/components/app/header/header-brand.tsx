@@ -16,8 +16,7 @@ export const HeaderBrand: FC<HeaderBrandProps> = ({ onNavigate }) => {
         alt="Hamptons Home Management"
         width={135}
         height={64}
-        priority
-        fetchPriority="high"
+        loading="eager"
       />
     </Link>
   )
