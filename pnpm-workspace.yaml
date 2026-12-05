@@ -1,0 +1,16 @@
+saveExact: true
+
+allowBuilds:
+  'sharp': true
+  'esbuild': true
+  '@tailwindcss/oxide': false
+
+overrides:
+  dompurify: 3.5.1
+  mongoose: 8.24.12
+  happy-dom: 21.0.4
+
+auditConfig:
+  ignoreGhsas:
+    - GHSA-834v-8h66-3h79
+    - GHSA-rj75-hqrm-r3gf
