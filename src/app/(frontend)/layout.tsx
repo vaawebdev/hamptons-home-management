@@ -10,10 +10,22 @@ import { FC, PropsWithChildren } from 'react'
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SERVER_URL!),
-  title:
-    'Hamptons Property Management Services | Over two decades of local expertise. Trusted service. Complete peace of mind.',
+  title: {
+    default: 'Hamptons Property Management | Hamptons Home Management',
+    template: '%s | Hamptons Home Management',
+  },
   description:
     'Premier luxury property management in the Hamptons by Anton Nesterov. 20+ years of local expertise in estate care, maintenance, and concierge services for discerning homeowners.',
+  openGraph: {
+    type: 'website',
+    siteName: 'Hamptons Home Management',
+    locale: 'en_US',
+    title: 'Hamptons Property Management | Hamptons Home Management',
+    description:
+      'Premier luxury property management in the Hamptons by Anton Nesterov. 20+ years of local expertise in estate care, maintenance, and concierge services for discerning homeowners.',
+    images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Hamptons Home Management' }],
+  },
+  twitter: { card: 'summary_large_image', images: ['/og-image.jpg'] },
   icons: [
     { rel: 'icon', url: '/favicon.ico' },
     {

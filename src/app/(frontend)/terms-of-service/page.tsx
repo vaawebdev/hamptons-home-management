@@ -4,8 +4,8 @@ import { Metadata } from 'next'
 import { FC } from 'react'
 
 export const metadata: Metadata = {
-  title:
-    'Terms Of Service | Hamptons Property Management Services | Over two decades of local expertise. Trusted service. Complete peace of mind.',
+  title: 'Terms of Service',
+  alternates: { canonical: '/terms-of-service' },
 }
 
 const Page: FC = async () => {

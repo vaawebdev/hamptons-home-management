@@ -8,6 +8,7 @@ allowBuilds:
 overrides:
   dompurify: 3.5.1
   mongoose: 8.24.12
+  happy-dom: 21.0.4
 
 auditConfig:
   ignoreGhsas:
