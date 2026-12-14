@@ -37,7 +37,7 @@
     "libphonenumber-js": "1.13.18",
     "lodash-es": "4.18.1",
     "lucide-react": "1.87.0",
-    "next": "16.5.0",
+    "next": "16.5.1",
     "next-recaptcha-v3": "1.5.3",
     "payload": "3.94.2",
     "payload-totp": "3.0.7",
